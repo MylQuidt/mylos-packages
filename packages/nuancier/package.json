@@ -1,0 +1,28 @@
+{
+  "abi": 1,
+  "architecture": "any",
+  "author": "MylOS",
+  "category": "graphics",
+  "color": 15361342,
+  "dependencies": [
+    "prisme>=1.0.0"
+  ],
+  "description": "Crée une palette de cinq couleurs, vérifie le contraste du texte et exporte tes favoris en PNG ou JSON.",
+  "displayName": "Nuancier",
+  "entry": "main.py",
+  "icon": "assets/icone.png",
+  "kind": "app",
+  "minOS": "0.6.0",
+  "name": "nuancier",
+  "permissions": [
+    "storage",
+    "clipboard",
+    "documents"
+  ],
+  "screenshots": [
+    "assets/apercu.png"
+  ],
+  "sha256": "a0738b1fecb6d20355398a16b8400964be2ff746e199a84d39fbd97d1a336629",
+  "size": 42982,
+  "version": "1.0.0"
+}

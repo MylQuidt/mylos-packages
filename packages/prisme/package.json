@@ -1,0 +1,18 @@
+{
+  "abi": 1,
+  "architecture": "any",
+  "author": "MylOS",
+  "category": "library",
+  "color": 1074521,
+  "dependencies": [],
+  "description": "Bibliothèque couleur pour Python. Conversion entre RVB et TSV, harmonies, interpolation, luminance relative et calcul du contraste.",
+  "displayName": "Prisme",
+  "entry": "prisme.py",
+  "kind": "library",
+  "minOS": "0.6.0",
+  "name": "prisme",
+  "permissions": [],
+  "sha256": "063b82d86df1f2b40582d49d93f7f8c2ebe518f57bd5671505b72f107bd0b4c4",
+  "size": 2529,
+  "version": "1.0.0"
+}
