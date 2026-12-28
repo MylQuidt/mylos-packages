@@ -1,0 +1,4 @@
+{
+  "payload": "{\"channel\":\"experimental\",\"expires\":1826968926,\"format\":\"mylpkg-v1\",\"generated\":1798456926,\"packages\":[],\"repository\":\"MylQuidt/mylos-packages\",\"revision\":1}",
+  "signature": "3804ba5ba822b0918fcd56cd3c6bb37ffadbc2028e00aae1711533b28c6b796b229cb15c56ab6a33c0920eb1a9113201043314a73ae9e2d17db4751ac4330d02"
+}
