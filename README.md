@@ -17,6 +17,16 @@ Le **Myl Store** et les commandes **mypkg** et **mylpkg** de MylOS partagent le 
 
 La bibliothèque Python **[Prisme](packages/prisme/package.json)** s’installe automatiquement avec Nuancier. Tu peux aussi la déclarer dans les dépendances de ton projet.
 
+## Lire un tableau avec Relevés
+
+[Relevés](packages/releves/package.json) ouvre les fichiers CSV, TSV, XLSX et MYLS. Compare deux séries, inspecte la moyenne mobile et exporte le résultat en PDF ou PNG. L’exemple solaire utilise des données fictives.
+
+[![Exemple solaire dans Relevés](packages/releves/assets/apercu.png)](packages/releves/assets/apercu.png)
+
+Lance `mypkg install releves`, puis sélectionne un fichier dans **Fichiers** et appuie sur **Ctrl + Maj + O**. Depuis le Terminal, `mypkg open /home/mesures.csv` présente le même choix. La lecture du document est accordée après confirmation. L’export demande une destination séparée.
+
+Dans une copie du projet ouverte avec **Voir le code**, F8 vérifie les calculs et Ctrl + F5 permet d’essayer un autre tableau. La [première version](https://github.com/MylQuidt/mylos-packages/releases/tag/releves-v1.0.0) a été empaquetée dans Myl Code, transmise au PC par Passerelle puis signée via le catalogue.
+
 ## Installer et lancer
 
 Dans le Myl Store, choisis une application, lis ses permissions et clique sur **Installer**. Depuis le terminal, ces commandes installent Carnet et Nuancier avec leurs dépendances puis ouvrent Carnet.
