@@ -1,0 +1,27 @@
+{
+  "abi": 1,
+  "architecture": "any",
+  "author": "MylOS",
+  "category": "productivity",
+  "changes": "Recherche SQLite FTS5, sauvegarde automatique, corbeille, import de texte et export de documents.",
+  "color": 3644304,
+  "dependencies": [],
+  "description": "Garde tes notes Markdown à portée de main. Recherche dans le texte et les tags, épingle tes idées et exporte-les en PDF, Word ou Markdown.",
+  "displayName": "Carnet",
+  "entry": "main.py",
+  "icon": "assets/icone.png",
+  "kind": "app",
+  "minOS": "0.6.0",
+  "name": "carnet",
+  "permissions": [
+    "storage",
+    "documents",
+    "clipboard"
+  ],
+  "screenshots": [
+    "assets/apercu.png"
+  ],
+  "sha256": "ac0a7eea427e5593953d2034a6955d82b09826171ca7b93b7c8f4c68580b6c83",
+  "size": 66290,
+  "version": "1.0.0"
+}

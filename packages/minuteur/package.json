@@ -1,0 +1,27 @@
+{
+  "abi": 1,
+  "architecture": "any",
+  "author": "MylOS",
+  "category": "productivity",
+  "changes": "Cycles personnalisés, rappel à la fin de chaque étape, progression sur sept jours et journal CSV.",
+  "color": 15298894,
+  "dependencies": [],
+  "description": "Planifie tes séances de concentration, alterne pauses et travail et suis tes objectifs avec un historique exportable.",
+  "displayName": "Minuteur",
+  "entry": "main.py",
+  "icon": "assets/icone.png",
+  "kind": "app",
+  "minOS": "0.6.0",
+  "name": "minuteur",
+  "permissions": [
+    "storage",
+    "notifications",
+    "documents"
+  ],
+  "screenshots": [
+    "assets/apercu.png"
+  ],
+  "sha256": "c49944ba94f92bfc5d741d1b6a928e0bc55230f60e94508b59a873de0507559d",
+  "size": 50582,
+  "version": "1.0.0"
+}

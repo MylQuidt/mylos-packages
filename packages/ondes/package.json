@@ -1,0 +1,26 @@
+{
+  "abi": 1,
+  "architecture": "any",
+  "author": "MylOS",
+  "category": "audio",
+  "changes": "Générateur de signaux à 48 kHz, oscilloscope, analyse FFT et expériences guidées.",
+  "color": 3305928,
+  "dependencies": [],
+  "description": "Compose un signal de test à deux oscillateurs. Observe la somme et ses harmoniques, mesure le spectre et exporte du WAV ou un relevé CSV.",
+  "displayName": "Ondes",
+  "entry": "main.py",
+  "icon": "assets/icone.png",
+  "kind": "app",
+  "minOS": "0.6.0",
+  "name": "ondes",
+  "permissions": [
+    "audio",
+    "documents"
+  ],
+  "screenshots": [
+    "assets/apercu.png"
+  ],
+  "sha256": "e5b297706e29a7cc691bc292afc8d016b4a2cc285b5f18559a19f737b9a2f532",
+  "size": 41284,
+  "version": "1.0.0"
+}

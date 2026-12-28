@@ -1,0 +1,25 @@
+{
+  "abi": 1,
+  "architecture": "any",
+  "author": "MylOS",
+  "category": "games",
+  "changes": "Grilles reproductibles de 7 à 61 prismes, partie sauvegardée, modes souris et clavier.",
+  "color": 1076583,
+  "dependencies": [],
+  "description": "Tourne les prismes d’une mosaïque hexagonale pour relier chaque cristal à la source. Quatre formats de grille, défi du jour, indices et meilleurs scores.",
+  "displayName": "Éclats",
+  "entry": "main.py",
+  "icon": "assets/icone.png",
+  "kind": "app",
+  "minOS": "0.6.0",
+  "name": "eclats",
+  "permissions": [
+    "storage"
+  ],
+  "screenshots": [
+    "assets/apercu.png"
+  ],
+  "sha256": "ed2291ae70ec9631c3cf1233adce44fd304d1ad095ec3b62fec9d8f7a092b544",
+  "size": 87973,
+  "version": "1.0.0"
+}

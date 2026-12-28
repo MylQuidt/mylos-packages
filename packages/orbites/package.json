@@ -1,0 +1,26 @@
+{
+  "abi": 1,
+  "architecture": "any",
+  "author": "MylOS",
+  "category": "education",
+  "changes": "Trajectoires, collisions avec fusion, zoom et reprise des expériences au format JSON.",
+  "color": 5534952,
+  "dependencies": [],
+  "description": "Lance des planètes du bout de la souris. Observe les trajectoires, mesure leur énergie et compare tes systèmes gravitationnels dans trois laboratoires.",
+  "displayName": "Orbites",
+  "entry": "main.py",
+  "icon": "assets/icone.png",
+  "kind": "app",
+  "minOS": "0.6.0",
+  "name": "orbites",
+  "permissions": [
+    "storage",
+    "documents"
+  ],
+  "screenshots": [
+    "assets/apercu.png"
+  ],
+  "sha256": "2a843e1f120e45ebd6501c7bea5fed22b66aa7c919cdc495a4372ca63ab5251f",
+  "size": 105675,
+  "version": "1.0.0"
+}
