@@ -1,0 +1,31 @@
+{
+  "abi": 1,
+  "architecture": "any",
+  "author": "MylOS",
+  "category": "productivity",
+  "changes": "Lecture depuis Fichiers, choix de deux séries, graphiques et tableau triable. Aucun historique de documents n’est conservé.",
+  "color": 1211508,
+  "dependencies": [],
+  "description": "Compare les valeurs de tes tableaux CSV, TSV, XLSX et MYLS. Explore les courbes, les moyennes mobiles et la répartition des mesures. Exporte une synthèse en PDF ou PNG.",
+  "displayName": "Relevés",
+  "entry": "main.py",
+  "extensions": [
+    "csv",
+    "tsv",
+    "xlsx",
+    "myls"
+  ],
+  "icon": "assets/icone.png",
+  "kind": "app",
+  "minOS": "0.6.0",
+  "name": "releves",
+  "permissions": [
+    "documents"
+  ],
+  "screenshots": [
+    "assets/apercu.png"
+  ],
+  "sha256": "645ccbe6f2c212da552df4ec61dd94b801e42e40a9e4285d28c7fb0c8b468be3",
+  "size": 72882,
+  "version": "1.0.0"
+}
